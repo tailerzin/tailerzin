@@ -96,4 +96,4 @@ Estudo **Análise e Desenvolvimento de Sistemas** e uso Java e Spring Boot como 
 ## 🤝 Vamos conversar?
 
 Se você busca alguém que gosta de **entender o processo, achar o gargalo e construir a solução**, vamos conversar.
-[LinkedIn](www.linkedin.com/in/thallys-silva) · [E-mail](mailto:thallysjose007@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/thallys-silva/) · [E-mail](mailto:thallysjose007@gmail.com)
