@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/thallys-silva" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="emailto:thallysjose007@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=thallysjose007@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
@@ -51,7 +51,7 @@ Estudo **Análise e Desenvolvimento de Sistemas** e uso Java e Spring Boot como 
 **Problema:** ir além das regras fixas de leitura para classificar e extrair campos de formatos variados de boletos fiscais em PDF.  
 **Solução:** API REST que extrai o texto do PDF, valida a linha digitável e usa IA local (Ollama) para extrair campos estruturados em JSON, sem enviar dados sensíveis para serviços externos.  
 **Stack:** Java · Spring Boot · Ollama  
-🔗 [Repositório](https://github.com/tailerzin/Indentificador_de_boleto)
+🔗 [Repositório](https://github.com/tailerzin/Identificador_de_boleto)
 
 ### 💰 Controle de Gastos Residencial &nbsp; `🎯 Desafio técnico`
 **Problema:** desafio técnico para construir e integrar uma aplicação Full Stack do zero em 2 a 3 horas, usando uma stack fora da minha rotina.  
@@ -96,4 +96,4 @@ Estudo **Análise e Desenvolvimento de Sistemas** e uso Java e Spring Boot como 
 ## 🤝 Vamos conversar?
 
 Se você busca alguém que gosta de **entender o processo, achar o gargalo e construir a solução**, vamos conversar.
-[LinkedIn](https://www.linkedin.com/in/thallys-silva) · [E-mail](emailto:thallysjose007@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/thallys-silva) · [E-mail](https://mail.google.com/mail/?view=cm&fs=1&to=thallysjose007@gmail.com)
